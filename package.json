@@ -28,7 +28,7 @@
     "joi": "^17.3.0",
     "morgan": "^1.9.1",
     "pm2": "^5.1.0",
-    "systeminformation": "^5.27.14",
+    "systeminformation": "^5.33.44",
     "winston": "^3.2.1",
     "xss-clean": "^0.1.1"
   },
